@@ -1,6 +1,6 @@
 # 💻 Hi there, I'm Vaibhav 👋
 
-🔐 **Aspiring Pentration Tester| MERN Stack Developer | Cybersecurity Enthusiast**
+🔐 **Pentration Tester| MERN Stack Developer | Cybersecurity Enthusiast**
 
 ---
 
