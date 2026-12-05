@@ -1,27 +1,29 @@
 # Hi, I'm Vaibhav Limbachiya 👋
 
-**Penetration tester · Bug bounty researcher · MERN stack developer**
+**Penetration Tester | Bug Bounty Researcher**
 
-I work on web application security, vulnerability assessment, and practical security automation. My development background helps me understand how applications are built and where security boundaries can fail. I test systems with authorization and focus on findings I can reproduce and explain clearly.
+I research security issues in web applications and APIs. My interests include access control, business logic, vulnerability assessment, OSINT, and reconnaissance. I work within authorized scope and focus on clear, reproducible evidence.
 
-## What I'm working on
+## Security focus
 
-- Web and API security research, with a focus on access control and application logic.
-- Reconnaissance scripts that make repeatable research easier.
-- Full stack projects built with MongoDB, Express, React, and Node.js.
+- Web application and API penetration testing
+- Bug bounty research and responsible disclosure
+- Reconnaissance and security workflow automation
+- Hands-on learning in my personal security lab
 
-## Selected projects
+## Security project
 
-| Project | What it does |
-| --- | --- |
-| [scripty](https://github.com/vaibhav1466/scripty) | Shell scripts for bug bounty reconnaissance. |
-| [EquipRentals](https://github.com/vaibhav1466/Mern_App_Equiprentals) | Equipment rental application built with the MERN stack. |
-| [RFID Product Scanner](https://github.com/vaibhav1466/RFID-Product-Scanner-IOT-Project-) | IoT project for tracking products with RFID. |
-| [Zerodha Clone](https://github.com/vaibhav1466/Project_Zerodha_Clone) | Web application project inspired by Zerodha. |
+**[scripty](https://github.com/vaibhav1466/scripty)** — Shell scripts for bug bounty reconnaissance.
 
-## Background and tools
+## Tools I use
 
-I previously interned as a MERN stack developer at **INFOLABZ**, where I worked on three projects. I use **Burp Suite, Kali Linux, Nmap, and Wireshark** for security work, and **JavaScript, React, Node.js, Express, and MongoDB** for development.
+Burp Suite · Kali Linux · Nmap · Wireshark · Linux · Git
+
+## Development background
+
+I previously interned as a MERN stack developer at **INFOLABZ**. Building applications with JavaScript, React, Node.js, Express, and MongoDB informs how I approach application security.
+
+Other projects: [EquipRentals](https://github.com/vaibhav1466/Mern_App_Equiprentals) · [RFID Product Scanner](https://github.com/vaibhav1466/RFID-Product-Scanner-IOT-Project-) · [Zerodha Clone](https://github.com/vaibhav1466/Project_Zerodha_Clone)
 
 ## Connect
 
